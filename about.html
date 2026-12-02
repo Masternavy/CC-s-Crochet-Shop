@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CC's Crochet Shop | About</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- MUSIC PLAYER -->
+<div class="music-controls" style="
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    left: auto;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #f5e8ef;
+    padding: 8px 12px;
+    border-radius: 30px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+">
+
+    <button id="musicToggle" type="button"
+        aria-label="Play music"
+        style="
+            width: 42px;
+            height: 42px;
+            border: none;
+            border-radius: 50%;
+            background-color: #805b91;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        ">▶</button>
+
+    <input
+        type="range"
+        id="volumeSlider"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Music volume"
+        title="Adjust music volume"
+        style="width: 100px; accent-color: #805b91; cursor: pointer;"
+    >
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/audio.mp3" type="audio/mpeg">
+</audio>
+
+<!-- HEADER -->
+<header>
+    <h1>About CC's Crochet Shop</h1>
+    <p>A little creativity in every stitch ♡</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="designs.html">Designs</a>
+    <a href="about.html" class="active" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+
+    <section class="welcome about-section">
+
+        <h2>My Story</h2>
+
+        <p>
+            Welcome to CC's Crochet Shop!
+        </p>
+
+        <p>
+            Crochet is a creative way to turn yarn into something
+            special. I created this website to share my handmade
+            projects and show the different things I enjoy making.
+            I started crocheting when I was 10 years old.
+        </p>
+
+        <p>
+            My creations include cute plushies, colorful flowers,
+            hearts, and fun accessories.
+        </p>
+
+        <p>
+            Each project is made one stitch at a time, with
+            patience, creativity, and love.
+        </p>
+
+        <!-- CROCHET LIST -->
+<div style="text-align: center; margin: 25px auto;">
+
+    <h3 style="color: #75577f; text-align: center;">
+        Things I Love to Crochet
+    </h3>
+
+    <ul style="
+        display: inline-block;
+        text-align: left;
+        margin: 0 auto 20px;
+        padding-left: 25px;
+    ">
+        <li>Cute plushies</li>
+        <li>Colorful flowers</li>
+        <li>Decorative hearts</li>
+        <li>Fun accessories</li>
+        <li>Blankets, and more to come!</li>
+    </ul>
+
+</div>
+
+        <p>
+            Thank you for visiting my shop and taking a look
+            at my creations!
+        </p>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 CC's Crochet Shop</p>
+</footer>
+
+<script src="music.js"></script>
+
+</body>
+</html>

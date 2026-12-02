@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plushie 2 | CC's Crochet Shop</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .product-page {
+            width: 100%; max-width: 1250px; margin: 30px auto;
+            padding: 30px; background-color: #fffaf5; border-radius: 14px;
+        }
+        .amazon-product-layout {
+            display: grid; grid-template-columns: 1fr 1fr;
+            align-items: start; gap: 35px; width: 100%;
+        }
+        .amazon-product-image {
+            width: 100%; min-width: 0; display: flex;
+            justify-content: center; align-items: flex-start;
+        }
+        .amazon-product-image img {
+            display: block; width: 100% !important;
+            max-width: 100% !important; height: 560px !important;
+            max-height: 560px !important; object-fit: contain;
+            margin: 0; padding: 0;
+        }
+        .amazon-product-info {
+            width: 100%; min-width: 0; text-align: left; padding: 15px;
+        }
+        .amazon-product-info h2 {
+            text-align: left; color: #805b91; font-size: 30px; margin-top: 0;
+        }
+        .product-price { font-size: 23px; font-weight: bold; color: #a65f83; }
+        .amazon-product-info hr {
+            border: 0; border-top: 1px solid #dfd2df; margin: 20px 0;
+        }
+        .amazon-product-info p { margin-bottom: 18px; }
+        .order-button {
+            display: inline-block; background-color: #805b91; color: white;
+            text-decoration: none; font-weight: bold; padding: 14px 28px;
+            border-radius: 8px; margin-top: 10px;
+        }
+        .order-button:hover { background-color: #684578; }
+        .small-order-note { font-size: 13px; color: #806f80; }
+        .shipping-note {
+            background-color: #f5eaf5; padding: 18px;
+            border-radius: 10px; margin-top: 30px;
+        }
+        .back-link {
+            display: inline-block; margin-top: 20px;
+            color: #805b91; font-weight: bold; text-decoration: none;
+        }
+        @media screen and (max-width: 700px) {
+            .amazon-product-layout { grid-template-columns: 1fr; }
+            .amazon-product-image img {
+                height: 350px !important; max-height: 350px !important;
+            }
+            .amazon-product-info { padding: 5px; }
+            .product-page { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- MUSIC PLAYER -->
+<div class="music-controls" style="
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    left: auto;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #f5e8ef;
+    padding: 8px 12px;
+    border-radius: 30px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+">
+
+    <button id="musicToggle" type="button"
+        aria-label="Play music"
+        style="
+            width: 42px;
+            height: 42px;
+            border: none;
+            border-radius: 50%;
+            background-color: #805b91;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        ">▶</button>
+
+    <input
+        type="range"
+        id="volumeSlider"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Music volume"
+        title="Adjust music volume"
+        style="width: 100px; accent-color: #805b91; cursor: pointer;"
+    >
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/audio.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+    <h1>CC's Crochet Shop</h1>
+    <p>Handmade with love, one stitch at a time!</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="designs.html">Designs</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+    <section class="product-page">
+        <div class="amazon-product-layout">
+
+            <div class="amazon-product-image">
+                <img src="images/plushie2.jpeg" alt="Crochet Plushie 2">
+            </div>
+
+            <div class="amazon-product-info">
+                <h2>Crochet Plushie 2</h2>
+
+                <p class="product-price">Price: Coming Soon</p>
+                <hr>
+
+                <p class="product-description">
+                    A handmade crochet plushie, carefully created with love.
+                    Contact the shop to ask about availability, colors,
+                    and custom requests.
+                </p>
+
+                <p>
+                    <strong>Customization:</strong><br>
+                    Ask about available colors and options when ordering.
+                </p>
+
+                <p>
+                    <strong>Availability:</strong><br>
+                    Made to order, subject to availability.
+                </p>
+
+                <a class="order-button"
+                   href="mailto:YOUR-GMAIL@gmail.com?subject=Order%20Inquiry%20-%20Plushie%202&body=Hello!%0A%0AI%20am%20interested%20in%20ordering%20Crochet%20Plushie%202.%0A%0AName:%0AShipping%20Address:%0AColor%20or%20custom%20requests:%0A%0APlease%20contact%20me%20about%20availability,%20payment,%20and%20shipping.%0A%0AThank%20you!">
+                    Order by Email
+                </a>
+
+                <p class="small-order-note">
+                    You'll be contacted to confirm your order.
+                </p>
+            </div>
+        </div>
+
+        <div class="shipping-note">
+            <strong>Ordering and shipping</strong>
+            <p>
+                Send an email to request this item. The shop owner will
+                contact you to confirm availability, price, payment,
+                and shipping arrangements. Shipping is arranged by request.
+            </p>
+        </div>
+
+        <a class="back-link" href="designs.html">&larr; Back to Designs</a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 CC's Crochet Shop</p>
+</footer>
+
+<script src="music.js"></script>
+</body>
+</html>

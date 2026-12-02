@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC's Crochet Shop | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="music-controls" style="
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    left: auto;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #f5e8ef;
+    padding: 8px 12px;
+    border-radius: 30px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+">
+
+    <button id="musicToggle" type="button"
+        aria-label="Play music"
+        style="
+            width: 42px;
+            height: 42px;
+            border: none;
+            border-radius: 50%;
+            background-color: #805b91;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        ">▶</button>
+
+    <input
+        type="range"
+        id="volumeSlider"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Music volume"
+        title="Adjust music volume"
+        style="width: 100px; accent-color: #805b91; cursor: pointer;"
+    >
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/audio.mp3" type="audio/mpeg">
+</audio>
+<header>
+    <h1>Contact CC's Crochet Shop</h1>
+    <p>I'd love to hear from you! ♡</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="designs.html">Designs</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active" aria-current="page">Contact</a>
+</nav>
+
+<main>
+
+    <section class="welcome">
+        <h2>Contact Me</h2>
+
+        <p>Thank you for visiting CC's Crochet Shop!</p>
+
+        <p>If you have any questions about my crochet creations
+        or would like to learn more about my projects,
+        feel free to contact me.</p>
+
+        <p>Email: your-email@example.com</p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 CC's Crochet Shop</p>
+</footer>
+
+<script src="music.js"></script>
+</body>
+</html>

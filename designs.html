@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designs | CC's Crochet Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- MUSIC PLAYER -->
+<div class="music-controls" style="
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    left: auto;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #f5e8ef;
+    padding: 8px 12px;
+    border-radius: 30px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+">
+
+    <button id="musicToggle" type="button"
+        aria-label="Play music"
+        style="
+            width: 42px;
+            height: 42px;
+            border: none;
+            border-radius: 50%;
+            background-color: #805b91;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        ">▶</button>
+
+    <input
+        type="range"
+        id="volumeSlider"
+        min="0"
+        max="100"
+        value="50"
+        aria-label="Music volume"
+        title="Adjust music volume"
+        style="width: 100px; accent-color: #805b91; cursor: pointer;"
+    >
+
+</div>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/audio.mp3" type="audio/mpeg">
+</audio>
+
+    <header>
+        <h1>CC's Crochet Shop</h1>
+        <p>Handmade with love, one stitch at a time!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="designs.html" class="active" aria-current="page">Designs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Our Crochet Designs</h2>
+
+            <p style="text-align:center;">
+                Browse our handmade creations!
+                Click on a picture to see more details or request an order.
+            </p>
+
+            <div class="design-grid">
+
+                <div class="design-card">
+                    <a href="plushie1.html">
+                        <img src="images/plushie1.jpeg"
+                             alt="Crochet Plushie 1">
+                    </a>
+                    <h3>Snorlax</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="plushie2.html">
+                        <img src="images/plushie2.jpeg"
+                             alt="Crochet Plushie 2">
+                    </a>
+                    <h3>Dumplings</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="plushie3.html">
+                        <img src="images/plushie3.jpeg"
+                             alt="Crochet Plushie 3">
+                    </a>
+                    <h3>Dumplings</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="heart1.html">
+                        <img src="images/heart1.jpeg"
+                             alt="Crochet Heart 1">
+                    </a>
+                    <h3>Small Heart</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="heart2.html">
+                        <img src="images/heart2.jpeg"
+                             alt="Crochet Heart 2">
+                    </a>
+                    <h3>Big Heart</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="flower1.html">
+                        <img src="images/flower1.jpeg"
+                             alt="Crochet Flower 1">
+                    </a>
+                    <h3>White Flower</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="flower2.html">
+                        <img src="images/flower2.jpeg"
+                             alt="Crochet Flower 2">
+                    </a>
+                    <h3>Red Flower</h3>
+                </div>
+
+                <div class="design-card">
+                    <a href="cathat.html">
+                        <img src="images/cathat.jpeg"
+                             alt="Crochet Cat Hat">
+                    </a>
+                    <h3>Cat Hat</h3>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CC's Crochet Shop</p>
+    </footer>
+
+<script src="music.js"></script>
+</body>
+</html>
